@@ -1,0 +1,574 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family:Arial, Helvetica, sans-serif;}
+.header{
+    width: 98.5VW;
+    height: 55px;
+    position: fixed;
+    background-color:#4b2e2eb4;
+    z-index: 999999;
+    font-family: 'Times New Roman', Times, serif;}
+.logo{
+    float: left;
+    width: 100px;
+    height:100% ;
+    padding-left: 20px;}
+.search-box{
+    float: left;     
+    margin-top: 10px;
+    margin-left: 20px;  
+    position: relative;}
+.search-box input{
+    width: 180px;
+    padding: 6px 35px 6px 25px;
+    border: none;
+    border-radius: 15px;
+    outline: none;
+    font-size: 14px;}
+.search-box .search-icon{
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #4b2e24;
+    font-size: 16px;}
+.headlist{
+    list-style: none;
+    float: right;
+    margin-top: 15px;}
+.headlist li{
+    display: inline-block;
+    margin-right: 30PX;
+    position: relative;}
+.headlist li a{
+    text-decoration: none;
+    font-weight: bold;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    position: relative;}
+.headlist li a:hover{
+    color: #d4af37;
+    font-weight: bold;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;}
+.headlist li a::after{
+    content: "";
+    position: absolute;
+    bottom: -3px;   
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: white;
+    transition: 1s ;}
+.headlist li a:hover::after{width: 100%; background-color: #000000;}
+.dropdown {position: relative;}
+.dropdown-menu {
+    position: absolute;
+    text-align: center;
+    top: 20px;    
+    left: -30px;
+    height: 150px;
+    background-color: #6b3e3e;
+    border: 1px solid white;
+    border-radius: 5px;
+    list-style: none;
+    width: 130px;
+    display: none;
+    opacity: 0;
+    transition: 0.5s;}
+.dropdown:hover .dropdown-menu,.dropdown-menu:hover {
+    display: block;
+    opacity: 1;}
+.dropdown-menu li {
+    display: block;
+    position: relative;}
+.dropdown-menu li a {
+    display: block;
+    padding: 10px 15px;
+    color: white;
+    font-size: 14px;
+    text-decoration: none;
+    position: relative;}
+.dropdown-menu li a::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 10%;
+    width: 0;
+    height: 2px;
+    background-color: white;
+    transition: width 0.3s ease;}
+.dropdown-menu li a:hover::after {width: 80%; background-color: #4b2e24;}
+.dropdown-menu li a:hover {
+    background-color: #d4af37;
+    color: white;}
+.dropdown:hover.dropdown-menu {
+    display: block;
+    opacity: 1;}
+/* /////////////////////////////////////////////////////////////////////////////////////////////////////// */
+.home ,.welcome ,.featured ,.experiences ,.choose ,.static ,.price ,.team ,.recent ,.footer ,.mangmment{
+    width: 98.5vw;
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-size: 98.5vw 100vh;
+    position: relative;
+    text-align: center;
+    background-color: #f5f0e1;}
+h2{
+    color:#4b2e2e;
+    padding-top: 70px;
+    font-size: 40px;}
+hr {
+    width: 100px;
+    border: 2px solid #d4af37;
+    margin: auto;
+    margin-top: 10px;}
+.parent{
+    width: 98.5vw;
+    height: 70vh;
+    position: relative;}
+/* section home */
+.home{background-image: url(../img/home.jpg);}
+.home-container{
+width: 50%;
+height: 50%;
+position: absolute;
+top: 50%;
+left: 50%;
+transform: translate(-50%,-50%);
+position: relative;
+text-align: center;}
+.home-overlay{
+    width: 100%;
+    height: 100%;
+    background-color: #0000005e;}
+.home-container h1{
+    color: rgb(255, 255, 255);
+    padding: 30px 0;
+    font-size: 65px;}
+.home-container p{
+    font-size: 20px;
+    color: #f5f0e1;
+    padding: 30px 0;}
+.home-container button{
+    width: 20%;
+    padding: 20px 0px;
+    border-radius: 8px;
+    font-size: 18px;
+    color: #4b2e24;
+    font-weight: bold;}
+.home-container .btn2{
+    background-color: #d4af37;
+    color: aliceblue;
+    margin-left: 20px;}
+.home-container button:hover{
+    width: 20%;
+    padding: 20px 0px;
+    border-radius: 8px;
+    opacity: 0.5;}
+/* section Welcome */
+.welcome-parent div{
+    float: left;
+    width: 24%;
+    height: 300px;
+    margin-left: 7%;
+    margin-top: 10%;
+    text-align: center;
+    background-color: #fff;
+    border: 1px solid #4b2e2e;
+    position: relative;
+    border-radius: 8px;}
+.welcome-parent div .fa-solid{
+    font-size: 30px;
+    color:#d4af37;
+    padding-top: 20px;
+    z-index: 2; position: relative;}
+.welcome-parent div h3{
+    margin: 20px;
+    font-weight: bold;
+    color: #4b2e2e;
+    z-index: 2; position: relative;}
+.welcome-parent div:hover h3{
+    color: #f5f0e1;
+    transition: 1s;}
+.welcome-parent div p{
+    padding: 10px;
+    color: #1c1c1c;
+    z-index: 2; position: relative;}
+.welcome-parent div:hover p{
+    color: #f5f0e1;
+    transition: 1s;}
+.welcome-parent div::after{
+    position: absolute;
+    content: "";
+    width: 0;
+    height: 0;
+    top: 0;
+    left: 0;
+    background-color: #573930;
+    z-index: 1;
+    opacity: 0}
+.welcome-parent div:hover:after{
+    width: 100%;
+    height: 100%;
+    opacity: 0.7;
+    transition: 1s;}
+.welcome-parent div  a{
+    position: absolute; top: 230px ;left: 30%;
+    cursor: pointer; text-decoration: none;   
+    color: #ffc400;
+    font-size: 20px;
+    font-weight: bold;
+    padding-top: 5px;
+    height: 30px;
+    width: 40%;
+    z-index: 2;}
+/* section featured */
+.featured .parent{
+    width: 98.5vw;
+    height: 60vh ;
+    position: relative;}
+.featured .parent div{
+    float: left;
+    width: 300px;
+    height: 200px;
+    margin-left: 7%;
+    margin-top: 50px;
+    text-align: center;
+    position: relative;
+    border-radius: 8px;
+    overflow: hidden;
+    background-size: cover;}
+.featured .parent div .content{
+    width: 0;
+    height: 0;
+    background-color: rgba(75, 46, 46, 0.315);
+    line-height: normal;
+    position: absolute;
+    top: -50px;
+    left: -21px;
+    z-index: 1;
+    color: #fff;
+    text-align: center;
+    box-sizing: border-box;
+    visibility: hidden;}
+.featured .parent div:hover .content{
+    width: 100%;
+    height: 100%;
+    visibility: visible;}
+.featured .parent div .content h3{
+    color: #fff;
+    font-size: 30px;
+    padding-top: 30px;}
+.featured .parent div .content p{
+    margin-top: 20px;
+    color: #f5f0e1;}
+.featured .parent div .content i{
+    margin-top: 30px;
+    background-color: #fff;
+    width: 40px;
+    height: 30px;
+    padding-top: 7px;
+    text-align: center;
+    color: rgb(131, 131, 133);
+    font-size: 20px;
+    border-radius: 6px;}
+/* section experiences */
+.experiences .parent div{
+    float: left;
+    margin-left: 6%;
+    margin-top: 50px;
+    border: 5px solid black;
+    border-radius: 10px;
+    width: 25%;
+    height: 200px;
+    position: relative;
+    overflow-wrap: break-word;}
+.experiences .parent div::after{
+    position: absolute;
+    content: "";
+    width: 0;
+    height: 0;
+    top: 0;
+    left: 0;
+    background-color: rgba(75, 46, 46, 0.5);
+    opacity: 0}
+.experiences .parent div:hover:after{
+    width: 100%;
+    height: 100%;
+    opacity: 0.5;
+    transition: 0.5s;
+    z-index: 1;}
+.experiences .parent div i{
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    font-size: 30px;
+    cursor: pointer;
+    color: rgb(58, 58, 236);}
+.experiences .parent div i{color: rgb(24, 24, 117);}
+.experiences .parent div h3{
+    padding:0 70px;
+    font-size: 25px;
+    font-weight: bold;
+    color: #494949;
+    margin-top: 20px;
+    box-sizing: border-box;}
+.experiences .parent div:hover h3{color: #000000;}
+.experiences .parent div p{margin-top: 40px;  color: #29357a;}
+.experiences .parent div:hover p{color: #0c143f;}
+/* choose */
+.choose .div1{
+    width: 65%;
+    height: 100%;
+    float: left;
+    text-align: left;
+    padding: 10%;}
+.choose hr{margin-left: 0px;}
+.choose .div1 p{
+margin-top: 30px;
+margin-bottom: 40px;
+color: #444444;}
+.choose .div1 ul li{
+    margin-top: 20px;
+    display: flex;
+    color: #444444;}
+.choose .div1 ul li i{margin-right: 10px;}
+.choose .div2{
+    width: 35%;
+    height: 100%;
+    float: right;
+    padding-top: 10%;
+    padding-right: 100px;}
+.choose .div2 img{ width: 100%; height: 80%;}
+.choose .div2 ul li{ 
+    border-radius: 50%;
+    margin: 10px 5px;
+    display: inline-block;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    background-color: rgb(174, 174, 175);}
+.choose .div2 ul li:hover{background-color: #4b2e24;}
+/* statistics */
+.statistics , .management{
+    width: 98.5vw;
+    height: 60vh;
+    margin-top: 20vh;
+    background-image: url(../img/static.jpg);
+    background-attachment: fixed;
+    background-repeat:no-repeat ;
+    background-size: cover; }
+.statistics-overlay , .management-overlay{
+    background-color:rgba(75, 46, 46, 0.664);
+    width: 100%; 
+    height: 100%;}
+.statistics .statistics-overlay div{
+    width: 12%;
+    float: left;
+    margin-left: 10%; margin-top: 10%;}
+.statistics .statistics-overlay div i{font-size: 40PX; margin-bottom: 15px; color: #fffdfd;}
+.statistics .statistics-overlay div h3{font-weight: 900PX; margin-bottom: 15px; color: #c2c0c0;}
+.statistics .statistics-overlay div span{ color: #a8a8a8;}
+/* price */
+.price h2{
+    color: black;
+    padding-top: 70px;
+    font-size: 40px;}
+.price>div{
+    width: 20%;
+    height: 65%;
+    float: left;
+    margin-top: 50px;
+    margin-left: 10%;
+    border: 2px solid #664c4c;
+    border-radius: 10px; 
+    position: relative; overflow: hidden;} 
+.price div::after{
+    position: absolute;
+    content: "";
+    width:100%;
+    height: 0;
+    top: 0;
+    left: 0;
+    background-color: #3f302c;
+    opacity: 0;     z-index: 1;}
+.price div:hover:after{
+    width: 100%;
+    height: 100%;
+    opacity: 0.5;
+    transition: 0.5s;}
+.price h3{
+    padding-top:10px ;
+    margin: 30px auto;
+    z-index: 2; position: relative;}
+.price .div1:hover h3,.price .div1:hover ul li,.price .div1:hover .dolr h4,.price .div1:hover ul li{color: #fff;}
+.price .dolr{
+    width: 100px;
+    height: 100px;
+    margin: auto;
+    border: 2px solid #4b2e24;
+    border-radius: 50%;
+    padding: 20px 0;
+    text-transform: uppercase;
+    z-index: 2; position: relative;}
+.price .dolr h4{font-size: 35px; margin-top: 10px; z-index: 2; position: relative;}
+.price ul{
+    list-style: none;
+    text-transform: capitalize; z-index: 2; position: relative;
+    margin-top: 10%;}
+.price ul li{padding: 10px 0;}
+.price button{
+    width: 50%;
+    height: 30px;
+    border-radius: 8px;
+    margin-top: 20px;
+    margin-bottom: -10px; z-index: 2; position: relative;}
+/* management */
+.management{ background-image: url(../img/mangment.jpg); }
+.management .container .content{ height: 150px;}
+.management .container{position: relative;
+    width:40vw;
+    float: left;
+    margin-left:6vw ; 
+    margin-top: 10vh;}
+.management .container .content img{position: absolute;
+    left: 20px;
+    width: 150px; 
+    height: 150px; 
+    border-radius: 50%;}
+.management .container .content h3{ margin-left: 150px; 
+    margin-bottom: 20px; 
+    font-weight: 900;
+    color: #fff; 
+    font-size: 25px;}
+.management .container .content span{ margin-left: 100px; color: #d6d6d6; margin-top: 100px; }
+.management .container p{margin: 20px 50px; color: #b1b1b1;}
+/* team */
+.team .card{ width: 25%; 
+    height: 60%; 
+    border-radius: 8px;
+    float: left; 
+    margin-left: 6%; 
+    margin-top: 50px; 
+    background-color: #746868;
+    position: relative;}
+.team .social{ 
+    position: relative;
+    width: 80%;
+    height: 50%;
+    margin: 30px auto;
+    border-radius: 8px;}
+.team img{
+    width: 100%;
+    height: 100%;
+    border-radius: 8px; position: relative; z-index: 2;}
+.team .overlay{background-color: rgb(75, 46, 46, 0.3);
+    position: absolute; 
+    z-index: 3;
+    top: 0; 
+    left: 0;
+    border-radius: 8px;
+    width: 100%; height: 100%;
+    visibility: hidden; }
+.card:hover .overlay{ visibility: visible; border-radius: 8px;}
+.team a{ display: block; 
+    width: 45px; 
+    height: 45px; 
+    margin-left: auto;
+    color: #4b2e24; 
+    background: #fffdfd; 
+    border-radius: 50%;
+    font-size: 20px;}
+.team i{line-height: 45px; }
+.team .card::after{
+    position: absolute;
+    content: "";
+    width:100%;
+    border-radius: 8px;
+    height: 0;
+    top: 0;
+    left: 0;
+    background-color: rgba(75, 46, 46, 0.7);
+    opacity: 0}
+.team .card:hover:after{
+    width: 100%;
+    height: 100%;
+    opacity: 0.5;
+    transition: 0.5s; }
+.team .card h3{
+    font-size: 25px;
+    margin: 30px auto; position: relative; z-index: 2;}
+.team .card:hover h3{ color: #fff;}
+.team .card .content p{
+    font-size: 20px;
+    color: #3b3b3b; position: relative; z-index: 2;}
+.team .card:hover .content p{color: #b4b4b4;}
+    /* recent */
+.recent .parent{
+    width: 80%;
+    margin: 40px auto;}
+.recent .parent .card{float: left;
+    position: relative;
+    width: 30%;
+    border: 2px solid #4b2e24;
+    border-radius: 8px;
+    height: 100%;} 
+.recent .parent .card-d{margin:0 5%;}
+.recent .parent .card::after{
+    position: absolute;
+    content: "";
+    width: 100%;
+    height: 0;
+    top: 0;
+    left: 0;
+    background-color:#533a31;
+    transition: .5s;
+    opacity: .5;
+    border-radius: 10px;
+    z-index: 1;}
+.recent .parent .card:hover:after{height: 100%;}
+.recent .parent .card .img{
+    width: 80%; height: 30%;
+    position: relative; z-index: 2;
+    margin: 10px auto 10px auto;}
+.recent .parent .card .img img{width: 100%; height: 100%; border-radius: 8px;}
+.recent .parent .card ul{list-style: none; height: 50px;}
+.recent .parent .card ul li{display: inline; width: 20%;}
+.recent .parent .card ul .li-d{ margin: 0 10%;}
+.recent .parent .card ul li a{color: #4b2e24; position: relative; z-index: 2;}
+.recent .parent .card:hover ul li a{ color: #e0e0e0;}
+.recent .parent .card ul li i{line-height: 20px; font-size: 20px;}
+.recent .parent .card ul span{margin-left: 5px; position: relative; z-index: 2;}
+.recent .parent .card h3{margin: 10px 0; font-size: 25px; position: relative; z-index: 2;}
+.recent .parent .card:hover h3{ color: #fff;}
+.recent .parent .card p{ color: #292929;
+    margin-bottom: 20px; padding-top: 10px;
+    font-size: 20px; position: relative; z-index: 2;}
+.recent .parent .card-d p{margin-top: 40px;}
+.recent .parent .card:hover p{color: #e0e0e0;}
+.recent .parent .card a{text-decoration: none; font-weight: bold; position: relative; z-index: 2; color: #4b2e2e;}
+/* foot */
+.foot{height: 45vh; width: 98.5vw; }
+.footer{height: 40vh;padding: 10PX 0PX;
+    background-image: url(../img/foot.jpg); background-size: 100% 100%;}
+.footer ,.overlay{width: 100% ; height: 100%;background-color: #0000007e;}
+.footer .img{width: 20%;
+    height: 60%;
+    border: 2px solid whitesmoke;
+    border-radius: 8px;
+    margin: auto;}
+.footer .img img{width: 100%;
+    height: 100%;
+    border-radius: 8px;}
+.footer ul{list-style: none;
+    height: 60px;
+    margin: 20px 0px 8px 0px;}
+.footer ul li{display: inline;}
+.footer ul li i{line-height: 60px;
+    width: 80px;
+    background-color: #fff;color: #4b2e2e;
+    border-radius: 50%;
+    font-size: 30px;}
+.footer .copy-right{font-size: 15px; color: white;}
